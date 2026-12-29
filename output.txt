@@ -1,0 +1,16 @@
+constant [-535084613950, -535084613949] in 10^-12
+reflection [-535084613950, -535084613949] in 10^-12
+products 4 [-534574970648, -534574970647] in 10^-12
+interaction 4 [-356611778, -356611777] in 10^-12
+products 16 [-534957389156, -534957389155] in 10^-12
+interaction 16 [-25384156, -25384155] in 10^-12
+products 32 [-535020385355, -535020385354] in 10^-12
+interaction 32 [-6751130, -6751129] in 10^-12
+products 64 [-535052298081, -535052298080] in 10^-12
+interaction 64 [-1790650, -1790649] in 10^-12
+twenty shifted intervals rejected
+C_1(1/2) H/48 + 3*T/8 - V/16 C_2(0) -H/12 - T/4 + V/8
+fixed endpoint table passed
+constant T/2 - 3*V/4
+24 basis changes and 36 covariances passed
+25 Barnes duplication checks passed
